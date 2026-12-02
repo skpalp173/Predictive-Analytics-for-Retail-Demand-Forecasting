@@ -1,0 +1,17 @@
+[
+  "tests/test_pipeline.py::test_clean_sales_rejects_empty_and_all_negative_inputs",
+  "tests/test_pipeline.py::test_clean_sales_rejects_invalid_inputs",
+  "tests/test_pipeline.py::test_clean_sales_rejects_missing_required_columns",
+  "tests/test_pipeline.py::test_external_factors_disabled_and_csv_merge",
+  "tests/test_pipeline.py::test_feature_engineering_and_random_forest_forecast",
+  "tests/test_pipeline.py::test_forecasting_and_multi_store_comparison",
+  "tests/test_pipeline.py::test_inventory_shortage_and_overstock_flagging",
+  "tests/test_pipeline.py::test_load_and_clean_handles_anomalies",
+  "tests/test_pipeline.py::test_load_and_clean_multi_store_and_anomalies",
+  "tests/test_pipeline.py::test_portfolio_watchlist_runs_for_all_skus",
+  "tests/test_pipeline.py::test_realtime_demo_sync_and_unconfigured_check",
+  "tests/test_pipeline.py::test_recommendations_reordering_and_pricing",
+  "tests/test_pipeline.py::test_single_store_backward_compatibility",
+  "tests/test_pipeline.py::test_trend_and_seasonality_outputs",
+  "tests/test_pipeline.py::test_trend_seasonality_and_store_aggregation"
+]
